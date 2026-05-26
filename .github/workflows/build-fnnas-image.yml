@@ -441,7 +441,7 @@ jobs:
         if: ${{ steps.down.outputs.status == 'success' && !cancelled() }}
         uses: ophub/fnnas@main
         with:
-          fnnas_path: fnnas/*.img.xz
+          fnnas_path: fnnas/*.img.gz
           fnnas_board: ${{ inputs.fnnas_board }}
           fnnas_kernel: ${{ inputs.fnnas_kernel }}
           auto_kernel: ${{ inputs.auto_kernel }}
